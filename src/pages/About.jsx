@@ -270,7 +270,7 @@ export default function About() {
               <p>That includes auditorium and cinema seating, office and workplace furniture, and hospital and healthcare furniture across a focused portfolio of international brands.</p>
             </div>
             <div className="about-image reveal">
-              <img src="https://www.furniconcepts.com/images/leadcom/products/AUDITORIUM-SEATING-CHAIR-A03.jpg" alt="Leadcom FIPO LUXE auditorium seating, supplied by GST Concepts in Oman" />
+              <img src="/images/leadcom/products/auditorium-seating-chair-a03.webp" alt="Leadcom FIPO LUXE auditorium seating, supplied by GST Concepts in Oman" />
             </div>
           </div>
         </div>
