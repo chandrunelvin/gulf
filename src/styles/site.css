@@ -2273,11 +2273,35 @@ section {
 
 .collection-item-contain {
     background: #fff;
+    border: 1px solid rgba(26, 26, 26, 0.08);
+}
+
+/* Product cutouts: keep the whole image visible on white, no dark wash over it,
+   and give the caption its own strip below the image so it never covers the product. */
+.collection-item-contain::before {
+    display: none;
 }
 
 .collection-item-contain img {
+    position: absolute;
+    inset: 0 0 64px 0;
+    height: calc(100% - 64px);
     object-fit: contain;
-    padding: 28px;
+    padding: 24px 24px 8px;
+}
+
+.collection-item-contain .overlay {
+    height: 64px;
+    display: flex;
+    align-items: center;
+    padding: 0 24px;
+    background: #fff;
+    border-top: 1px solid rgba(26, 26, 26, 0.06);
+}
+
+.collection-item-contain .overlay span {
+    font-size: 22px;
+    color: var(--dark);
 }
 
 .overlay,
